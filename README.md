@@ -67,7 +67,7 @@ You can visit and explore in the ZiShop template at [ZiShop.vercel.app](https://
 
 2. Clone the project
   ```bash
-  git clone https://github.com/ZahraMirzaei/online-shop.git
+  git clone https://github.com/RuisAntonio/online-shop
   ```
 3. Install project dependencies
   ```bash
